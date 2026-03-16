@@ -1,0 +1,8 @@
+Student Grade Management System (Python)
+
+Description:
+The Student Grade Management System is a Python-based console application designed to manage and analyze student academic records. The system allows users to add student details along with their subject marks, calculate the average marks, identify the top-performing student, search for a specific student, and display all student records.
+
+The project uses basic Python concepts such as lists, dictionaries, functions, loops, and lambda expressions to store and process student data efficiently. It follows a menu-driven approach, where users can choose different operations like adding students, calculating averages, or finding the topper.
+
+This project helps demonstrate fundamental programming concepts and simple data management techniques using Python.
